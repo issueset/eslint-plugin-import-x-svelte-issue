@@ -10,7 +10,7 @@ const config = defineConfig([
   importX.flatConfigs.recommended,
   importX.flatConfigs.typescript,
   {
-    files: ['**/*.{ts,tsx}'],
+    files: ['**/*.{js,mjs,cjs,jsx,mjsx,ts,tsx,mtsx}'],
     settings: {
       'import-x/resolver': {
         typescript: true
