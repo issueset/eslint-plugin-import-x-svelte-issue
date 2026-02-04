@@ -10,15 +10,13 @@ const config = defineConfig([
   importX.flatConfigs.recommended,
   importX.flatConfigs.typescript,
   {
-    files: ['**/*.{js,mjs,cjs,jsx,mjsx,ts,tsx,mtsx}'],
+    files: ['**/*.{ts,tsx}'],
     settings: {
       'import-x/resolver': {
         typescript: true
       }
     },
     rules: {
-      'import-x/no-dynamic-require': 'warn',
-      'import-x/no-nodejs-modules': 'warn',
       'import-x/no-duplicates': ['warn', { 'prefer-inline': true }]
     },
   },
